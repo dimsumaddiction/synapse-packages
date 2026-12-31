@@ -1,0 +1,14 @@
+{
+    "name": "Synapse",
+    "packages": [
+        {
+            "id": "testpkg",
+            "name": "testpkg",
+            "description": "An example package. Use it with packages.testpkg.a and packages.testpkg.b()",
+            "author": "Synapse",
+            "version": "1.0",
+            "archive": "testpkg.zip",
+            "sha256": "7ea35181e716a946b9da84adc56612e4874e6926eee9ba92710f8059a2e7f051"
+        }
+    ]
+}
